@@ -11,7 +11,7 @@ on:
       - "pyproject.toml"
       - ".github/workflows/testing.yml"
   pull_request:
-    branches: [ master ]
+    branches: [ master, validation/base-20261116 ]
     paths:
       - "**.py"
       - "pyproject.toml"
@@ -21,7 +21,7 @@ on:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
     strategy:
       matrix:
         python-version: [3.8]
